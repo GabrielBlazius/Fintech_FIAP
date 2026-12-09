@@ -1,2 +1,10 @@
 # Fintech_FIAP
-Projeto desenvolvido em html e css da fintech da fiap
+Tela de dashboard do projeto fintech da fiap, feito em html,css e Tailwind CSS.
+
+## Arquivos
+- `index.html`: estrutura da tela
+- `styles.css`: estilos próprios
+- `assets/`: fotos de perfil (PNG)
+
+Autor: Gabriel Blazius, RM 575583, turma 1TDSOT
+
